@@ -1,5 +1,3 @@
-H.E.L.P. Wiki
-
 ## Setup
 
 #### Beacons
