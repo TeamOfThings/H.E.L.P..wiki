@@ -1,1 +1,1 @@
-https://github.com/TeamOfThings/H.E.L.P./wiki/1)-Setup-and-Run
+[non cliccare qui](https://github.com/TeamOfThings/H.E.L.P./wiki/1-Setup-and-Run) 
