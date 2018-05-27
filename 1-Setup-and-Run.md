@@ -1,6 +1,6 @@
 ## Setup
 
-#### Beacons
+#### Beacons (or tags)
 
 In case you are using the RadBeacon dots, you can configure them with the proper [application](https://support.radiusnetworks.com/hc/en-us/sections/360000129866-RadBeacon-Config-App). Our beacons have the following settings:
 
