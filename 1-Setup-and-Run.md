@@ -10,7 +10,7 @@ In case you are using the RadBeacon dots, you can configure them with the proper
 
 #### Stations
 
-Give a unique identifier to each station: write the id in the field "id" of *station.json* file.
+Give a unique identifier to each station: write the id in the field "id" of [station.json](https://github.com/TeamOfThings/H.E.L.P./wiki/Appendix-1:-Station-JSON-format).
 
 *(**Brief note:** we use the following pattern: 03ffHH where H is an hexadecimal character. Be aware, if you change the pattern you will need to change the bot properly since it defines a regex which matches that pattern for the purpouses of adding/removing a station.)*
 
@@ -18,12 +18,13 @@ Connect all your stations to your home network. Connect the server as well and w
 
 #### Server
 
-Into *server.json* write the IP as well in the fields "server-ip" and "broker-ip". **(scrivere anche di inserire le credenziali per il DB remoto)**.
+Into [server.json](https://github.com/TeamOfThings/H.E.L.P./wiki/Appendix-2:-Server-JSON-format) write the IP as well in the fields "server-ip" and "broker-ip".
 Still in *server.json* write into the field "positions" the map <stationId, roomName> of your stations (or add them therafter with the bot).
+The server connects to a [remote database](https://mlab.com/) as well: if you don't need it just comment the proper line in the python file of the server (**TODO** linkare il file); otherwise write in the json file your credentials.
 
 ## Run
 
-*(**Brief note:** at the moment the *station.json* file shows the MAC addresses of our test devices. For a quick check, you could write there the MAC addresses of your devices, or you can add them with the bot thereafter. The user's map <MAC, name> should be added in *server.json* as well in the field "devices". Let's suppose for a moment you have valid entries in the json file.)*
+*(**Brief note:** at the moment the *station.json* file shows the MAC addresses of our test devices. For a quick check, you could write there the MAC addresses of your own devices, or you can add them with the bot thereafter. The user's map <MAC, name> should be added in *server.json* as well in the field "devices". Let's suppose for a moment you have valid entries in the json file.)*
 
 Command to run the stations:
 
@@ -39,7 +40,7 @@ python analyzer.py server.json
 
 Turn your BLE devices on, run the script *analyzer .py* on the server and *sniffer .py* on each station. The stations will filter and send to the server only the RSSi of the devices present in their json file (the sent message is written in the stdout as well for debug). The server will collect the RSSi, build a map and periodically perform the triangulation: the result of the triangulation is printed on the stdout.
 
-**NOTE:** check with **hcitools** command if the stations see their bluetooth module/dongle; in case the stations can't the run the following commands:
+**NOTE:** check with `hcitools` command if the stations can see their bluetooth module/dongle; in case the stations can't, then run the following commands:
 
 ```bash
 sudo ls cat sl quello che fa sempre luca
