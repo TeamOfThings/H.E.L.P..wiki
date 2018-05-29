@@ -29,7 +29,7 @@ The server connects to a [remote database](https://mlab.com/) as well: if you do
 Command to run the stations:
 
 ```bash
-sudo python sniffer.py station.json
+sudo python station.py station.json
 ```
 
 Command to run the server:
