@@ -35,7 +35,7 @@ sudo python station.py station.json
 Command to run the server:
 
 ```bash
-python analyzer.py server.json
+python server.py server.json
 ```
 
 Turn your BLE devices on, run the script *analyzer .py* on the server and *sniffer .py* on each station. The stations will filter and send to the server only the RSSi of the devices present in their json file (the sent message is written in the stdout as well for debug). The server will collect the RSSi, build a map and periodically perform the triangulation: the result of the triangulation is printed on the stdout.
